@@ -1,4 +1,8 @@
 # satisfactory-to-blender
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/JimmyNos/satisfactory-to-blender)
+![GitHub all releases](https://img.shields.io/github/downloads/JimmyNos/satisfactory-to-blender/total)
+![License](https://img.shields.io/github/license/JimmyNos/satisfactory-to-blender)
+![Last commit](https://img.shields.io/github/last-commit/JimmyNos/satisfactory-to-blender)
 
 A **Blender extension** that imports **save data and models** from Coffee Stain Studios' game [Satisfactory](https://www.satisfactorygame.com/).
 
